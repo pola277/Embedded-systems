@@ -1,49 +1,60 @@
+<div align="center">
 
-# Unit 01 - C Programming
+# 🟦 Unit 01 — C Programming
 
 ![Status](https://img.shields.io/badge/Status-In_Progress-orange?style=for-the-badge)
-![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge)
+![Language](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Field](https://img.shields.io/badge/Field-Embedded_Systems-purple?style=for-the-badge)
 
-## Overview
+### *Learn • Build • Debug • Improve*
 
-This unit focuses on C programming fundamentals for Embedded Systems.
+</div>
 
-## Skills & Topics
+---
+
+## 🎯 Overview
+
+This unit covers **C programming fundamentals** as the foundation for Embedded Systems.
+We start with the basics, move through problem solving, and end with practical implementations.
+
+## 🛠️ Skills & Topics
 
 - C Programming Fundamentals
-- Problem Solving
+- Problem Solving & Algorithms
 - Code Implementation
-- Debugging
+- Debugging & Testing
 
-## Practical Work
+## 🗂️ Practical Work
 
-| Category | Description |
-|---|---|
-| Code | Practice and implementations |
-| Assignments | Course assignments and solutions |
-| Quizzes | Quiz results and mistake reviews |
-| Projects | Practical projects and experiments |
+| Category | Description | Folder |
+|---|---|---|
+| Code | Practice and implementations | [`Code`](Code/) |
+| Assignments | Course assignments and solutions | [`Assignments`](Assignments/) |
+| Quizzes | Quiz results and mistake reviews | [`Quizzes`](Quizzes/) |
+| Exams | Exam records and performance review | [`Exams`](Exams/) |
+| Projects | Practical projects and experiments | [`Projects`](Projects/) |
 
-## Progress
+## 📊 Progress
 
-- [ ] Complete the unit topics
+- [x] Unit structure set up
+- [ ] Complete unit topics
 - [ ] Finish assignments
 - [ ] Review quizzes
 - [ ] Complete practical projects
 
-## Repository Structure
+## 📚 Repository Structure
 
-- [Notes](Notes.md)
-- [Code](Code/)
-- [Assignments](Assignments/)
-- [Quizzes](Quizzes/)
-- [Exams](Exams/)
-- [Projects](Projects/)
+- [`Notes.md`](Notes.md) — concepts, examples, and things to revisit
+- [`Code`](Code/) — practice implementations
+- [`Assignments`](Assignments/) — course assignments with solutions
+- [`Quizzes`](Quizzes/) — quiz results and corrections
+- [`Exams`](Exams/) — exam records and review
+- [`Projects`](Projects/) — hands-on projects
 
 ---
 
-<p align="center">
-  <b>LEARN • BUILD • DEBUG • IMPROVE</b>
-</p>
-ٍٍ
+<div align="center">
+
+[🔙 Back to First Term](../README.md) • [🏠 Root README](../../README.md)
+
+</div>

@@ -1,24 +1,31 @@
+<div align="center">
 
-# Assignments
+# 📚 Assignments
 
 ![Category](https://img.shields.io/badge/Category-Assignments-blue?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Practical_Application-purple?style=for-the-badge)
 
-## Assignment Tracker
-
-| Assignment | Topic | Status |
-|---|---|---|
-| Assignment 01 | To be updated | Planned |
-
-## Submission Records
-
-Each assignment will include:
-
-- Problem description
-- My solution
-- Testing and results
-- Challenges and improvements
+</div>
 
 ---
 
-*Solutions and implementations are documented as part of my learning journey.*
+## 📋 Assignment Tracker
+
+| Assignment | Topic | Status |
+|---|---|---|
+| Assignment 01 | To be updated | ⬜ Planned |
+
+## 📥 Submission Records
+
+Each assignment includes:
+
+- **Problem description** — what the assignment asks for
+- **My solution** — source code (`main.c`) and explanation
+- **Testing and results** — how it was tested and what it produced
+- **Challenges and improvements** — what was hard and how to do better
+
+---
+
+<p align="center">
+  <em>Solutions and implementations are documented as part of my learning journey.</em>
+</p>

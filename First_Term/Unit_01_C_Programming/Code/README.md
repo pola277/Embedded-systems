@@ -1,22 +1,29 @@
+<div align="center">
 
-# Code Library
+# 💻 Code Library
 
-![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge)
+![Language](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Category](https://img.shields.io/badge/Category-Practice-success?style=for-the-badge)
 
-## Implementations
+</div>
+
+---
+
+## 📦 Implementations
 
 | Program | Description | Status |
 |---|---|---|
-| Coming Soon | First C implementation | Planned |
+| Coming Soon | First C implementation | ⬜ Planned |
 
-## Skills Practiced
+## 🎯 Skills Practiced
 
 - Problem Solving
-- C Syntax
+- C Syntax & Semantics
 - Debugging
 - Code Organization
 
 ---
 
-*All implementations are written for learning and practice.*
+<p align="center">
+  <em>All implementations are written for learning and practice.</em>
+</p>

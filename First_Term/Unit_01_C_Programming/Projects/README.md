@@ -1,16 +1,21 @@
+<div align="center">
 
-# Projects
+# 🛠️ Projects
 
 ![Category](https://img.shields.io/badge/Category-Projects-success?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Hands_On_Engineering-blue?style=for-the-badge)
 
-## Project Portfolio
+</div>
+
+---
+
+## 📦 Project Portfolio
 
 | Project | Description | Status |
 |---|---|---|
-| Coming Soon | First practical project | Planned |
+| Coming Soon | First practical project | ⬜ Planned |
 
-## Project Documentation
+## 📄 Project Documentation
 
 Each project should include:
 
@@ -23,7 +28,7 @@ Each project should include:
 - Challenges and improvements
 - Photos or videos
 
-## Skills Developed
+## 🚀 Skills Developed
 
 - Design and Implementation
 - Problem Solving
@@ -32,4 +37,6 @@ Each project should include:
 
 ---
 
-*From theory to practical engineering.*
+<p align="center">
+  <em>From theory to practical engineering.</em>
+</p>
