@@ -14,13 +14,18 @@
 
 > Add key concepts you learn here — data types, control flow, functions, pointers, memory, etc.
 
+i learn git and USED GitHub and what is the diff between LOCAL AND REMOTE REPO AND i start using it 
+
 ## 💡 Important Examples
 
 > Add small, focused code examples that illustrate each concept.
 
+that what is branches and why we made it it was my weak point at past
+
 ## 🔄 Things to Revisit
 
 > Topics that need more practice or a second look.
+
 
 ---
 
