@@ -1,60 +1,31 @@
+<div align="center">
 
-# Unit 01 - My Notes
-
-![Status](https://img.shields.io/badge/Status-In_Progress-orange?style=for-the-badge)
-![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Embedded_Systems-purple?style=for-the-badge)
-
----
-
-## Important Concepts
-
-## Important Examples
-
-## Things to Revisit
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Keep_Learning-Keep_Building-success?style=flat-square" />
-</p>
-
-# Unit 01 - My Notes
+# 📝 Unit 01 — My Notes
 
 ![Status](https://img.shields.io/badge/Status-In_Progress-orange?style=for-the-badge)
-![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge)
+![Language](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-Embedded_Systems-purple?style=for-the-badge)
 
----
-
-## Important Concepts
-
-## Important Examples
-
-## Things to Revisit
+</div>
 
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Keep_Learning-Keep_Building-success?style=flat-square" />
-</p>
+## 🔑 Important Concepts
 
-# Unit 01 - My Notes
+> Add key concepts you learn here — data types, control flow, functions, pointers, memory, etc.
 
-![Status](https://img.shields.io/badge/Status-In_Progress-orange?style=for-the-badge)
-![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Embedded_Systems-purple?style=for-the-badge)
+## 💡 Important Examples
 
----
+> Add small, focused code examples that illustrate each concept.
 
-## Important Concepts
+## 🔄 Things to Revisit
 
-## Important Examples
-
-## Things to Revisit
+> Topics that need more practice or a second look.
 
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Keep_Learning-Keep_Building-success?style=flat-square" />
-</p>
+<div align="center">
+
+<img src="https://img.shields.io/badge/Keep_Learning-Keep_Building-success?style=flat-square" />
+
+</div>
