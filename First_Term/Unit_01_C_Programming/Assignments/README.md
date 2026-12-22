@@ -13,7 +13,8 @@
 
 | Assignment | Topic | Status |
 |---|---|---|
-| Assignment 01 | To be updated | ⬜ Planned |
+| Assignment 01 | C Basics | ✅ Completed |
+| Assignment 02 | C Basics | ✅ Completed |
 
 ## 📥 Submission Records
 
